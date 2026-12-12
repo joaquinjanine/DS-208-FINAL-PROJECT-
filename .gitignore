@@ -1,0 +1,22 @@
+# Raw and processed data files (keep data/raw/ untouched and untracked)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.parquet
+
+# Secrets and local environment variables
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
