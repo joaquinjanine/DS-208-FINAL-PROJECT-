@@ -1,4 +1,4 @@
-"""# Cebu Residential Property Price Analysis
+# Cebu Residential Property Price Analysis
 
 This project analyzes how geographic location and micro-hubs drive residential property prices across Cebu, utilizing cleaned, deduplicated web-scraped listings.
 
